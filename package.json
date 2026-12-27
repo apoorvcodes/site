@@ -8,6 +8,9 @@
     "format": "prettier --write . && eslint src --ext .cjs,.js,.mjs,.ts,.tsx --fix",
     "start": "next start"
   },
+  "engines": {
+    "node": "22.x"
+  },
   "dependencies": {
     "@types/node": "20.5.9",
     "@types/react": "18.2.21",

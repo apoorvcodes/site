@@ -2,18 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  color-scheme: light;
-}
-
-body {
-  font-feature-settings: "kern", "liga", "calt", "onum";
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
-}
-
-::selection {
-  background: #1a1714;
-  color: #f6f1e7;
+@layer base {
+  html {
+    background: #ffffff;
+    color: #000000;
+    font-family: Times, "Times New Roman", serif;
+    font-size: 16px;
+  }
 }

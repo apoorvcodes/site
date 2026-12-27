@@ -1,6 +1,7 @@
 export const BASE_URL = "https://apxrv.sh" as const
 
-export const DATE_OF_BIRTH = new Date("2006-6-15")
+// Month is zero-indexed: 5 = June. (The old "2006-6-15" string parse is Invalid Date in Safari.)
+export const DATE_OF_BIRTH = new Date(2006, 5, 15)
 
 export const DISCORD_USER_ID = "924252039737905162" as const
 
@@ -14,8 +15,11 @@ export const SOCIAL_LINKS = {
   Twitter: "https://twitter.com/apoorvcodes",
 } as const
 
+/** Where I am. */
+export const LOCAL_TIME_LABEL = "SF" as const
+
 export const TIME_FORMAT_OPTIONS = {
-  timeZone: "Asia/Kolkata",
+  timeZone: "America/Los_Angeles",
   hour: "numeric",
   minute: "numeric",
   hour12: true,

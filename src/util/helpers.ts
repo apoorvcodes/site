@@ -1,8 +1,11 @@
-import { DATE_OF_BIRTH } from "@/util"
+import { DATE_OF_BIRTH } from "@/util/constants"
 
 /**
- * Calculates my age.
+ * Calculates my age, accounting for whether the birthday has passed this year.
  */
-export function calculateAge() {
-  return new Date(Date.now() - DATE_OF_BIRTH.getTime()).getFullYear() - 1970
+export function calculateAge(now = new Date()) {
+  let age = now.getFullYear() - DATE_OF_BIRTH.getFullYear()
+  const monthDiff = now.getMonth() - DATE_OF_BIRTH.getMonth()
+  if (monthDiff < 0 || (monthDiff === 0 && now.getDate() < DATE_OF_BIRTH.getDate())) age--
+  return age
 }
